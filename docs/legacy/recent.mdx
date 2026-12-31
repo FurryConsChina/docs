@@ -82,4 +82,4 @@ https://api.furrycons.cn/event/recent
 
 ## 迁移至新版
 
-新版接口为 `/open/event/recent`，需要携带免费申请的应用令牌，鉴权格式为 `Authorization: Bearer <token>`。将参数 `keep_old` 改为 `keepOld`，并根据[新版接口文档](/docs/活动/list-recent-open-events)更新响应字段映射。
+新版接口为 `/open/event/recent`，需要携带具备 `events:read` 权限的应用令牌，鉴权格式为 `Authorization: Bearer <token>`。将参数 `keep_old` 改为 `keepOld`，并根据[新版接口文档](/docs/活动/list-recent-open-events)更新响应字段映射。
